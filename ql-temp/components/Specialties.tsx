@@ -3,40 +3,17 @@ import SpecialtyCard from "./SpecialtyCard";
 export default function Specialties() {
   const specialties = [
     {
-      image: "/clinic/specialties/ortopedia.jpg",
+      image: "/hero/especialidades/ortopedia.jpg",
       title: "Ortopedia",
       description:
-        "Cirugía de pie, tobillo, rodilla, cadera y hombro.",
+        "Cirugía de pie, tobillo, rodilla, cadera y hombro realizada por especialistas altamente calificados.",
     },
+
     {
-      image: "/clinic/specialties/otorrino.jpg",
-      title: "Otorrinolaringología",
-      description:
-        "Cirugía funcional y reconstructiva de oído, nariz y garganta.",
-    },
-    {
-      image: "/clinic/specialties/ginecologia.jpg",
+      image: "/hero/especialidades/ginecologia.jpg",
       title: "Ginecología",
       description:
-        "Cirugía ginecológica ambulatoria de alta calidad.",
-    },
-    {
-      image: "/clinic/specialties/cirugia-general.jpg",
-      title: "Cirugía General",
-      description:
-        "Procedimientos laparoscópicos y mínimamente invasivos.",
-    },
-    {
-      image: "/clinic/specialties/cirugia-plastica.jpg",
-      title: "Cirugía Plástica",
-      description:
-        "Cirugía estética y reconstructiva.",
-    },
-    {
-      image: "/clinic/specialties/maxilofacial.jpg",
-      title: "Cirugía Maxilofacial",
-      description:
-        "Tratamientos quirúrgicos faciales de alta precisión.",
+        "Cirugía ginecológica ambulatoria con protocolos internacionales de seguridad.",
     },
   ];
 
@@ -57,8 +34,9 @@ export default function Specialties() {
           style={{
             textAlign: "center",
             fontSize: "46px",
-            color: "#1E1B4B",
+            color: "#0B4F8C",
             marginBottom: "20px",
+            fontWeight: "bold",
           }}
         >
           Nuestras Especialidades
@@ -67,7 +45,7 @@ export default function Specialties() {
         <p
           style={{
             textAlign: "center",
-            color: "#555",
+            color: "#666",
             fontSize: "20px",
             maxWidth: "800px",
             margin: "0 auto 70px",
@@ -75,14 +53,14 @@ export default function Specialties() {
           }}
         >
           Contamos con especialistas altamente calificados y tecnología de
-          última generación para ofrecer procedimientos seguros y resultados
-          de excelencia.
+          última generación para ofrecer procedimientos seguros, eficientes y
+          con los más altos estándares de calidad.
         </p>
 
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit,minmax(330px,1fr))",
+            gridTemplateColumns: "repeat(auto-fit,minmax(350px,1fr))",
             gap: "35px",
           }}
         >

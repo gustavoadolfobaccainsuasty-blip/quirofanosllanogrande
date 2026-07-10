@@ -4,8 +4,8 @@ export default function Hero() {
   return (
     <section
       style={{
-        background: "linear-gradient(135deg, #0B4F8C 0%, #0E74C8 100%)",
-        color: "#ffffff",
+        background: "linear-gradient(135deg,#1B1A4B,#0B4F8C)",
+        color: "#fff",
         padding: "80px 20px",
       }}
     >
@@ -20,11 +20,15 @@ export default function Hero() {
           flexWrap: "wrap",
         }}
       >
-        <div style={{ flex: 1, minWidth: "320px" }}>
+        <div
+          style={{
+            flex: 1,
+            minWidth: "320px",
+          }}
+        >
           <h1
             style={{
-              fontSize: "56px",
-              fontWeight: "bold",
+              fontSize: "58px",
               lineHeight: 1.1,
               marginBottom: "20px",
             }}
@@ -41,17 +45,16 @@ export default function Hero() {
               marginBottom: "35px",
             }}
           >
-            Quirófanos Llanogrande ofrece tecnología de última generación,
-            especialistas altamente calificados y una atención segura para
-            pacientes nacionales e internacionales.
+            Tecnología, seguridad y especialistas para procedimientos
+            ambulatorios de excelencia.
           </p>
 
           <button
             style={{
-              background: "#ffffff",
-              color: "#0B4F8C",
+              background: "#F58245",
+              color: "#fff",
               border: "none",
-              padding: "18px 40px",
+              padding: "18px 36px",
               borderRadius: "10px",
               fontSize: "20px",
               fontWeight: "bold",
@@ -60,44 +63,27 @@ export default function Hero() {
           >
             Agendar Valoración
           </button>
-          <div
-  style={{
-    display: "flex",
-    gap: "30px",
-    marginTop: "40px",
-    flexWrap: "wrap",
-  }}
->
-  <div>
-    <h2 style={{ color: "#fff", margin: 0 }}>15.000+</h2>
-    <small>Pacientes</small>
-  </div>
-
-  <div>
-    <h2 style={{ color: "#fff", margin: 0 }}>12</h2>
-    <small>Quirófanos</small>
-  </div>
-
-  <div>
-    <h2 style={{ color: "#fff", margin: 0 }}>80+</h2>
-    <small>Especialistas</small>
-  </div>
-</div>
         </div>
 
-        <div style={{ flex: 1, textAlign: "center", minWidth: "320px" }}>
+        <div
+          style={{
+            flex: 1,
+            minWidth: "320px",
+            textAlign: "center",
+          }}
+        >
           <Image
-            src="/hero/hero.jpg.jpeg"
+            src="/hero/hero.jpg"
             alt="Quirófanos Llanogrande"
-            width={700}
+            width={650}
             height={500}
+            priority
             style={{
               width: "100%",
-              maxWidth: "550px",
+              maxWidth: "560px",
               height: "auto",
               borderRadius: "20px",
               objectFit: "cover",
-              boxShadow: "0 20px 40px rgba(0,0,0,0.25)",
             }}
           />
         </div>
